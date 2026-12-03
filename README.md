@@ -31,6 +31,6 @@ Execute o programa com:
 ```
 
 ## Integrantes
-
-- [NOME DO INTEGRANTE 1]
-- [NOME DO INTEGRANTE 2]
+1 ulisses
+2 erick
+3 nina

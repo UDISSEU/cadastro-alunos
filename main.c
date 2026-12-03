@@ -1,5 +1,3 @@
-/* Integrantes: [NOME DO INTEGRANTE 1], [NOME DO INTEGRANTE 2] */
-
 #include <ctype.h>
 #include <errno.h>
 #include <float.h>
